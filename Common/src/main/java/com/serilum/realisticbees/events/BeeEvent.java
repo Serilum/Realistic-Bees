@@ -1,7 +1,7 @@
 package com.serilum.realisticbees.events;
 
-import com.natamus.collective.functions.SpawnEntityFunctions;
-import com.natamus.collective.functions.TaskFunctions;
+import com.serilum.collective.functions.SpawnEntityFunctions;
+import com.serilum.collective.functions.TaskFunctions;
 import com.serilum.realisticbees.config.ConfigHandler;
 import com.serilum.realisticbees.util.Reference;
 import com.serilum.realisticbees.util.Util;

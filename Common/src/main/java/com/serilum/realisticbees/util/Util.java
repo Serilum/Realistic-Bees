@@ -1,6 +1,6 @@
 package com.serilum.realisticbees.util;
 
-import com.natamus.collective.data.GlobalVariables;
+import com.serilum.collective.data.GlobalVariables;
 import com.serilum.realisticbees.config.ConfigHandler;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.Identifier;

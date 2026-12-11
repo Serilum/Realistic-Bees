@@ -1,7 +1,7 @@
 package com.serilum.realisticbees;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.realisticbees.forge.events.ForgeBeeEvent;
 import com.serilum.realisticbees.forge.config.IntegrateForgeConfig;
 import com.serilum.realisticbees.util.Reference;
